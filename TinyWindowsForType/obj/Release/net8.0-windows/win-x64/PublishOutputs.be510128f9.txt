@@ -1,0 +1,5 @@
+C:\Users\bobopan\Desktop\office\temp\smalltools\TinyWindowsForType\publish\TinyWindowsForType.exe
+C:\Users\bobopan\Desktop\office\temp\smalltools\TinyWindowsForType\publish\TinyWindowsForType.dll
+C:\Users\bobopan\Desktop\office\temp\smalltools\TinyWindowsForType\publish\TinyWindowsForType.deps.json
+C:\Users\bobopan\Desktop\office\temp\smalltools\TinyWindowsForType\publish\TinyWindowsForType.runtimeconfig.json
+C:\Users\bobopan\Desktop\office\temp\smalltools\TinyWindowsForType\publish\TinyWindowsForType.pdb
